@@ -1,4 +1,4 @@
-## Olá, eu sou o Daniel Bruno! 👋
+## Olá, eu sou o Daniel! 👋
 
 - 🌱 Formado em Engenharia de Software
 - 🔭 Desenvolvedor Flutter mobile
